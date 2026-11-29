@@ -1,0 +1,13 @@
+**/node_modules
+**/.next
+**/.next-e2e
+**/.medusa
+**/.turbo
+**/.env
+**/.env.*
+**/static
+**/uploads
+**/test-results
+**/playwright-report
+**/coverage
+_old-mysql-version

@@ -3,9 +3,17 @@ import Medusa from "@medusajs/js-sdk";
 import type { HttpTypes } from "@medusajs/types";
 import type { Locale } from "@/i18n/routing";
 
+/**
+ * Where the Medusa backend is reached.
+ * - On Vercel: BACKEND_URL, the private address of the `backend` service, injected by the binding in vercel.json
+ *   (available at runtime in server code, not during the build and not in middleware).
+ * - Elsewhere: MEDUSA_BACKEND_URL, or the local development server.
+ */
+export const BACKEND_URL = process.env.BACKEND_URL ?? process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000";
+
 /** The Medusa backend. Only the server talks to it; the browser never sees the publishable key. */
 export const medusa = new Medusa({
-  baseUrl: process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000",
+  baseUrl: BACKEND_URL,
   publishableKey: process.env.MEDUSA_PUBLISHABLE_KEY,
 });
 

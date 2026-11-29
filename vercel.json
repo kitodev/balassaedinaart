@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "backend": {
+      "root": "./",
+      "runtime": "container",
+      "entrypoint": "apps/backend/Dockerfile"
+    },
+    "storefront": {
+      "root": "apps/storefront/",
+      "framework": "nextjs",
+      "bindings": [{ "type": "service", "service": "backend", "format": "url", "env": "BACKEND_URL" }]
+    }
+  },
+  "rewrites": [
+    { "source": "/app", "destination": { "service": "backend" } },
+    { "source": "/app/(.*)", "destination": { "service": "backend" } },
+    { "source": "/admin/(.*)", "destination": { "service": "backend" } },
+    { "source": "/auth/(.*)", "destination": { "service": "backend" } },
+    { "source": "/hooks/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "storefront" } }
+  ]
+}
