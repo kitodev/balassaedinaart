@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/routing";
 import { cartId, forgetCart } from "@/lib/cart";
 import { siteUrl } from "@/lib/config";
 import { getRegion, localeHeaders, medusa } from "@/lib/medusa";
-import { CATALOG_TTL_SECONDS, forget, remember } from "@/lib/memo";
+import { CATALOG_TTL_SECONDS, forget, forgetShared, remember } from "@/lib/memo";
 import { CATALOG_KEY } from "@/lib/paintings/queries";
 import { methodsFromProviders, type PaymentMethod } from "@/lib/validation/checkout";
 
@@ -25,6 +25,7 @@ export function enabledPaymentMethods(): Promise<PaymentMethod[]> {
     },
     // Changes only when the shop owner edits the region; footer and every painting page show it.
     CATALOG_TTL_SECONDS > 0 ? 300 : 0,
+    { shared: true },
   );
 }
 
@@ -49,6 +50,7 @@ export async function completeCart(locale: Locale): Promise<CompletionResult> {
     await forgetCart();
     // The order took pieces out of stock: show the new stock (or "sold") right away.
     forget(CATALOG_KEY);
+    forgetShared();
     return { ok: true, orderId: result.order.id };
   } catch (error) {
     return { ok: false, error: completionError(error) };

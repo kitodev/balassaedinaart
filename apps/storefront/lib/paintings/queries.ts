@@ -14,14 +14,19 @@ export const CATALOG_KEY = "paintings:";
  * Remembered for a few seconds: every page needs it, and Medusa checks the stock again when adding to the cart.
  */
 function allPaintings(locale: Locale): Promise<Painting[]> {
-  return remember(CATALOG_KEY + locale, async () => {
-    const region = await getRegion();
-    const { products } = await medusa.store.product.list(
-      { region_id: region.id, fields: PRODUCT_FIELDS, limit: 500, order: "created_at" },
-      localeHeaders(locale),
-    );
-    return products.map(toPainting);
-  });
+  return remember(
+    CATALOG_KEY + locale,
+    async () => {
+      const region = await getRegion();
+      const { products } = await medusa.store.product.list(
+        { region_id: region.id, fields: PRODUCT_FIELDS, limit: 500, order: "created_at" },
+        localeHeaders(locale),
+      );
+      return products.map(toPainting);
+    },
+    undefined,
+    { shared: true },
+  );
 }
 
 export async function getPaintings(locale: Locale, filter: PaintingFilter = {}): Promise<Painting[]> {
