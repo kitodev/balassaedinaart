@@ -23,7 +23,8 @@ WORKDIR /repo/apps/backend/.medusa/server
 # Vercel sends traffic to port 80 unless PORT is set in the project; `medusa start` listens on $PORT.
 ENV PORT=80
 EXPOSE 80
-# Only starts the API + admin: Vercel gives a new container about 27 s to accept connections, and checking the
-# migrations against the database on every start took longer than that. Migrations are run separately, once per
-# schema change, with `npm run db:migrate` (apps/backend, .env pointing at the production database).
-CMD ["npx", "medusa", "start"]
+COPY --from=build /repo/apps/backend/vercel-start.mjs /repo/apps/backend/vercel-start.mjs
+# Listens on $PORT at once and forwards to Medusa as soon as it has started (see vercel-start.mjs): Vercel stops a
+# container that does not accept connections within ~27 s. Database migrations are not run here; run them once per
+# schema change with `npm run db:migrate` (apps/backend, .env pointing at the production database).
+CMD ["node", "/repo/apps/backend/vercel-start.mjs"]

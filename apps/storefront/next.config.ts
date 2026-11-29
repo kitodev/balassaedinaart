@@ -30,12 +30,16 @@ const nextConfig: NextConfig = {
   distDir: process.env.NEXT_DIST_DIR ?? ".next",
   images: {
     localPatterns: [{ pathname: "/images/**", search: "" }],
-    remotePatterns: imageHosts().map((url) => ({
-      protocol: url.protocol.replace(":", "") as "http" | "https",
-      hostname: url.hostname,
-      port: url.port,
-      pathname: "/**",
-    })),
+    remotePatterns: [
+      ...imageHosts().map((url) => ({
+        protocol: url.protocol.replace(":", "") as "http" | "https",
+        hostname: url.hostname,
+        port: url.port,
+        pathname: "/**",
+      })),
+      // Pictures uploaded on Vercel live in the project's Blob store (see apps/backend/src/modules/file-vercel-blob)
+      { protocol: "https" as const, hostname: "*.public.blob.vercel-storage.com", pathname: "/products/**" },
+    ],
     // The backend runs on localhost during development; Next.js refuses private addresses unless allowed.
     // (also in a local production preview, when the backend itself is on this machine)
     dangerouslyAllowLocalIP:

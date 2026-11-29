@@ -50,10 +50,30 @@ function paymentProviders(): ProviderConfig[] {
 }
 
 /**
- * Where uploaded pictures are stored. With S3_BUCKET set: an S3-compatible bucket (Cloudflare R2, AWS S3 …), needed
+ * Where uploaded pictures are stored. With BLOB_READ_WRITE_TOKEN set: a Vercel Blob store. With S3_BUCKET set: an S3-compatible bucket (Cloudflare R2, AWS S3 …), needed
  * in the cloud, where the server's disk is wiped on every deploy. Without it: the local ./static folder (development).
  */
 function fileModule() {
+  // On Vercel: the connected Blob store (Vercel injects its token as BLOB_READ_WRITE_TOKEN).
+  if (process.env.BLOB_READ_WRITE_TOKEN) {
+    return [
+      {
+        resolve: "@medusajs/medusa/file",
+        options: {
+          providers: [
+            {
+              resolve: "./src/modules/file-vercel-blob",
+              id: "vercel-blob",
+              options: {
+                token: process.env.BLOB_READ_WRITE_TOKEN,
+                prefix: "products/",
+              },
+            },
+          ],
+        },
+      },
+    ];
+  }
   if (!process.env.S3_BUCKET) return [];
   return [
     {
