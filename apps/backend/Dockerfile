@@ -10,6 +10,9 @@ RUN npm ci --workspace=@bea/backend --include-workspace-root --no-audit --no-fun
  && mkdir -p apps/backend/node_modules
 COPY apps/backend apps/backend
 WORKDIR /repo/apps/backend
+# The admin logs in with a JWT (kept in the browser) instead of a server session: Vercel runs several containers
+# side by side, and a session stored in one container's memory is unknown to the others (→ 401 after login).
+ENV ADMIN_AUTH_TYPE=jwt
 # Compiles the server and the admin dashboard into .medusa/server
 RUN npx medusa build
 
