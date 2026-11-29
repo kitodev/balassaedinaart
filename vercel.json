@@ -9,15 +9,93 @@
     "storefront": {
       "root": "apps/storefront/",
       "framework": "nextjs",
-      "bindings": [{ "type": "service", "service": "backend", "format": "url", "env": "BACKEND_URL" }]
+      "bindings": [
+        {
+          "type": "service",
+          "service": "backend",
+          "format": "url",
+          "env": "BACKEND_URL"
+        }
+      ]
     }
   },
   "rewrites": [
-    { "source": "/app", "destination": { "service": "backend" } },
-    { "source": "/app/(.*)", "destination": { "service": "backend" } },
-    { "source": "/admin/(.*)", "destination": { "service": "backend" } },
-    { "source": "/auth/(.*)", "destination": { "service": "backend" } },
-    { "source": "/hooks/(.*)", "destination": { "service": "backend" } },
-    { "source": "/(.*)", "destination": { "service": "storefront" } }
-  ]
+    {
+      "source": "/app",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/app/(.*)",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/auth/(.*)",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/hooks/(.*)",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "storefront"
+      }
+    }
+  ],
+  "images": {
+    "sizes": [
+      16,
+      32,
+      48,
+      64,
+      96,
+      128,
+      256,
+      384,
+      640,
+      750,
+      828,
+      1080,
+      1200,
+      1920,
+      2048,
+      3840
+    ],
+    "qualities": [
+      75,
+      90
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2592000,
+    "localPatterns": [
+      {
+        "pathname": "^/images/.*$",
+        "search": ""
+      }
+    ],
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "hjyqzwzgdssxqw8e.public.blob.vercel-storage.com",
+        "pathname": "^/products/.*$"
+      }
+    ]
+  }
 }

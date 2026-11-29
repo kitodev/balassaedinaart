@@ -29,6 +29,9 @@ const nextConfig: NextConfig = {
   // Separate build folder for the automated (e2e) tests so they do not collide with the dev server
   distDir: process.env.NEXT_DIST_DIR ?? ".next",
   images: {
+    // On Vercel (services): Vercel's image API, see lib/image-loader.ts and the "images" section of /vercel.json
+    ...(process.env.VERCEL ? { loader: "custom" as const, loaderFile: "./lib/image-loader.ts" } : {}),
+    qualities: [75, 90],
     localPatterns: [{ pathname: "/images/**", search: "" }],
     remotePatterns: [
       ...imageHosts().map((url) => ({
