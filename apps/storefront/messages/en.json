@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "tagline": "Art that makes your heart & home shine",
+    "description": "Handpainted, one-of-a-kind abstract paintings by Edina Balassa – buy original artworks online, with or without a frame, with secure payment.",
+    "titleHome": "Buy original paintings online"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "sold": "Past works",
+    "about": "About me",
+    "contact": "Contact",
+    "main": "Main menu",
+    "mobile": "Mobile menu",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "cart": "Cart ({count, plural, =0 {empty} =1 {1 item} other {# items}})",
+    "language": "Language",
+    "skip": "Skip to content",
+    "account": "My account",
+    "login": "Log in"
+  },
+  "common": {
+    "sold": "Sold out",
+    "noImage": "No image",
+    "loading": "Loading…",
+    "free": "Free",
+    "back": "Back",
+    "uniqueSuffix": "Unique piece",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity"
+  },
+  "home": {
+    "heroEyebrow": "Original paintings",
+    "heroTitle": "Art that makes your heart & home shine",
+    "heroText": "Handpainted, one-of-a-kind abstract artworks – with or without a frame, carefully packed, straight from the studio.",
+    "heroShop": "Go to the shop",
+    "heroCommission": "Request a commission",
+    "heroView": "View",
+    "introEyebrow": "So glad you're here!",
+    "introTitle": "I'm {artist}",
+    "introP1": "As an abstract painter I tell stories with colour, texture and layers. Every painting grows slowly, layer by layer – and each one exists only once.",
+    "introP2": "I believe a painting is more than decoration: it brings mood, calm and a personal story to your walls.",
+    "introCta": "More about me",
+    "introImageAlt": "{artist} in the studio",
+    "featuredEyebrow": "Gallery",
+    "featuredTitle": "Currently available works",
+    "featuredEmpty": "New works are coming soon.",
+    "featuredAll": "View all works",
+    "promisesTitle": "What you get with me",
+    "promises": [
+      {
+        "title": "A true original",
+        "text": "Every painting is a signed one-off, delivered with a certificate of authenticity."
+      },
+      {
+        "title": "Safely packed",
+        "text": "Carefully packed in several layers and shipped insured."
+      },
+      {
+        "title": "Framed if you like",
+        "text": "Choose from three frame colours – it arrives ready to hang."
+      }
+    ],
+    "commissionEyebrow": "Commissions",
+    "commissionTitle": "Would you like a painting in your own colours?",
+    "commissionText": "Tell me about your room, your favourite colours and the size – and I will paint your very own piece.",
+    "commissionButton": "Write to me"
+  },
+  "gallery": {
+    "eyebrow": "Shop",
+    "title": "Original paintings",
+    "intro": "Every work is one of a kind. Click a picture for size, technique and frame options.",
+    "empty": "There are no works available right now. Please check back soon!",
+    "metaTitle": "Shop – original paintings",
+    "metaDescription": "Handpainted abstract original paintings by {artist}, with or without a frame. Every piece is unique."
+  },
+  "sold": {
+    "eyebrow": "Archive",
+    "title": "Past works",
+    "intro": "These paintings have already found a new home. I would be happy to paint you a similar one as a commission.",
+    "commissionLink": "Request something similar.",
+    "empty": "No sold works yet.",
+    "metaTitle": "Past works",
+    "metaDescription": "Paintings by {artist} that have already been sold."
+  },
+  "painting": {
+    "size": "Size",
+    "technique": "Technique",
+    "year": "Created",
+    "piece": "Edition",
+    "pieceValue": "One-of-a-kind original (1/1), signed",
+    "priceNote": "Final price in CHF, shipping extra",
+    "shippingFree": "Free shipping",
+    "soldOut": "Sold out",
+    "frame": "Frame",
+    "withoutFrame": "Without frame",
+    "frameName": "{name} frame",
+    "framePlus": "+ {price}",
+    "total": "Total",
+    "addToCart": "Add to cart",
+    "added": "Added to your cart.",
+    "toCart": "Continue to the cart →",
+    "soldNotice": "This painting has already been sold.",
+    "requestSimilar": "Request something similar as a commission →",
+    "detailsTitle": "{title} – UNIQUE PIECE",
+    "details": [
+      "Size: {size}",
+      "Handpainted: {technique}",
+      "!One-of-a-kind original – only this one exists",
+      "Signed on the back",
+      "With certificate of authenticity",
+      "Sealed with UV-protective varnish",
+      "Insured shipping within Switzerland and to Liechtenstein"
+    ],
+    "shippingPayment": "Shipping & payment",
+    "shippingText": "Carefully packed and insured – within Switzerland and to Liechtenstein. You can pay by card, Apple Pay / Google Pay, PayPal or bank transfer.",
+    "shippingDetails": "Details",
+    "galleryLabel": "Image gallery",
+    "counter": "{current} / {total}",
+    "showImage": "Show image {number}",
+    "moreImages": "{title} – more images",
+    "imageAlt": "{title} – painting",
+    "cardSize": "{size}",
+    "metaTitleSold": "{title} (sold)",
+    "metaTitle": "{title} – original painting",
+    "metaDescription": "{title} – {technique}, {size}. Original painting from the studio of {artist}.",
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "shop": "Shop",
+    "artform": "Painting",
+    "adding": "Adding…",
+    "unavailable": "Sorry, that many pieces are no longer available.",
+    "addFailed": "That did not work. Please try again.",
+    "aboutPainting": "About the painting",
+    "quantity": "Quantity",
+    "onlyLeft": "{count, plural, =1 {Only 1 piece available!} other {Only # pieces available!}}",
+    "enlarge": "Enlarge image",
+    "lightbox": "{title} – full screen",
+    "closeLightbox": "Close",
+    "previousImage": "Previous image",
+    "nextImage": "Next image"
+  },
+  "cart": {
+    "title": "Cart",
+    "metaTitle": "Cart",
+    "empty": "Your cart is empty.",
+    "browse": "Go to the shop",
+    "remove": "Remove",
+    "withFrame": "{name} frame (+ {price})",
+    "withoutFrame": "Without frame",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "toCheckout": "Proceed to checkout",
+    "continue": "Continue shopping",
+    "notice": {
+      "cancelled": "The payment was cancelled and you have not been charged. Your cart is still here.",
+      "failed": "The payment did not go through and you have not been charged. Your cart is still here – feel free to try again."
+    },
+    "quantityOf": "Quantity of {title}",
+    "notEnough": "Sorry, that many pieces are not available.",
+    "each": "{price} each"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "metaTitle": "Checkout",
+    "contact": "Contact",
+    "name": "Full name",
+    "email": "E-mail",
+    "phone": "Phone",
+    "address": "Shipping address",
+    "country": "Country",
+    "zip": "Postal code",
+    "city": "City",
+    "street": "Street, house number",
+    "note": "Note",
+    "payment": "Payment method",
+    "yourOrder": "Your order",
+    "orderSummary": "Order summary",
+    "shipping": "Shipping",
+    "payable": "To pay",
+    "terms": "I have read and accept the <terms>terms and conditions</terms> and the <privacy>privacy policy</privacy>. *",
+    "submitTransfer": "Place order",
+    "submitOnline": "Continue to payment",
+    "processing": "Processing…",
+    "legalNote": "Order with obligation to pay.",
+    "genericError": "Something went wrong.",
+    "methods": {
+      "card": {
+        "title": "Card, Apple Pay, Google Pay",
+        "description": "Visa, Mastercard, American Express, Apple Pay, Google Pay – secure payment with Stripe."
+      },
+      "paypal": {
+        "title": "PayPal",
+        "description": "Pay with your PayPal account, or by card through PayPal."
+      },
+      "transfer": {
+        "title": "Bank transfer",
+        "description": "I reserve the painting for you and ship it once the payment has arrived."
+      }
+    },
+    "countries": {
+      "ch": "Switzerland",
+      "li": "Liechtenstein"
+    },
+    "countriesNote": "I ship to Switzerland and Liechtenstein. For other countries, just write to me.",
+    "payNow": "Pay now",
+    "changeDetails": "Change details",
+    "errors": {
+      "invalid": "Please fill in all required fields correctly.",
+      "empty": "Your cart is empty.",
+      "unavailable": "Sorry, a painting in your cart is no longer available. Please remove it from your cart.",
+      "method": "This payment method is currently unavailable.",
+      "failed": "Sorry, that did not work. Please try again or write to me.",
+      "rate": "Too many attempts. Please try again in a few minutes."
+    },
+    "loginHint": "Already a customer? <login>Log in</login> – your details are filled in and the order appears in your account."
+  },
+  "order": {
+    "metaTitle": "Order",
+    "number": "Order #{id}",
+    "headingPaid": "Thank you for your purchase!",
+    "headingTransfer": "Thank you for your order!",
+    "headingCancelled": "Order cancelled",
+    "headingPending": "The payment is not complete yet",
+    "paidText": "Thank you! I will contact you shortly by e-mail with the shipping details.",
+    "pendingText": "The payment is still being processed. Please reload the page in a few seconds.",
+    "cancelledText": "This order has been cancelled (expired or aborted).",
+    "backToGallery": "Back to the gallery",
+    "bankTitle": "Bank transfer details",
+    "bankIntro": "I have reserved the painting for you. Please transfer the total amount using these details:",
+    "beneficiary": "Beneficiary",
+    "iban": "IBAN",
+    "bank": "Bank",
+    "amount": "Amount",
+    "reference": "Reference",
+    "summary": "Summary",
+    "shipping": "Shipping",
+    "total": "Total",
+    "paymentMethod": "Payment method",
+    "shippingFree": "Free"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Write to me",
+    "metaTitle": "Contact",
+    "metaDescription": "Questions about a painting or a commission? Write to {artist}.",
+    "intro": "Questions about a painting, or a wish for a commissioned piece? I look forward to your message.",
+    "name": "Name",
+    "email": "E-mail",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you for your message! I will get back to you as soon as I can.",
+    "subjects": {
+      "question": "Question about a painting",
+      "commission": "Commission",
+      "other": "Other"
+    },
+    "honeypot": "Website",
+    "instagram": "Instagram",
+    "errorInvalid": "Please enter your name, a valid e-mail address and a message.",
+    "errorRate": "You have sent too many messages in a short time. Please try again later.",
+    "errorFailed": "The message could not be sent right now. Please try again later or write to me by e-mail."
+  },
+  "about": {
+    "eyebrow": "About me",
+    "metaTitle": "About me",
+    "metaDescription": "{artist}, abstract painter – about the studio, the technique and how the paintings come to life.",
+    "imageAlt": "Portrait of {artist}",
+    "intro": "Hi! I'm {artist}, an abstract painter. Since childhood I have thought in the language of colour – today I paint on canvas in my studio everything that is hard to say in words.",
+    "techniqueTitle": "About the technique",
+    "techniqueText": "I work with acrylic, structure paste and often gold leaf. The paintings are built layer by layer: thanks to deep textures and subtle play of light they look a little different at every time of day.",
+    "uniqueTitle": "Why are my paintings unique?",
+    "uniqueText": "Every painting is made only once and arrives with a signature on the back and a certificate of authenticity. No two are alike.",
+    "cta": "View the works"
+  },
+  "footer": {
+    "tagline": "Every painting is a one-of-a-kind, handpainted original.",
+    "pages": "Pages",
+    "information": "Information",
+    "legal": "Legal",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "This page could not be found",
+    "back": "Back to the shop"
+  },
+  "paintingStatus": {
+    "available": "Available",
+    "reserved": "Reserved",
+    "sold": "Sold"
+  },
+  "paymentMethod": {
+    "card": "Card / Apple Pay / Google Pay",
+    "paypal": "PayPal",
+    "transfer": "Bank transfer"
+  },
+  "info": {
+    "terms": {
+      "title": "Terms and conditions",
+      "sections": [
+        {
+          "heading": "",
+          "text": "These terms and conditions apply to the use of the {site} online shop."
+        },
+        {
+          "heading": "Operator",
+          "text": "Name: {artist} · Address: … · UID: … · E-mail: {email}"
+        },
+        {
+          "heading": "Ordering",
+          "text": "A painting is ordered with binding effect once it is in the cart, the delivery details are given and payment is made."
+        },
+        {
+          "heading": "Prices",
+          "text": "All prices are final prices in Swiss francs (CHF). The frame surcharge is shown separately on the product page."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "sections": [
+        {
+          "heading": "",
+          "text": "The data needed to process an order (name, e-mail, phone, delivery address) is used solely to fulfil the order."
+        },
+        {
+          "heading": "Processors",
+          "text": "Payment: Stripe, PayPal · Hosting: … · Shipping: Swiss Post"
+        }
+      ]
+    },
+    "shipping": {
+      "title": "Shipping and payment",
+      "sections": [
+        {
+          "heading": "Shipping",
+          "text": "The paintings are carefully packed in several layers and shipped insured within Switzerland and to Liechtenstein, usually within 3–5 working days."
+        },
+        {
+          "heading": "Payment methods",
+          "text": "Card (Visa, Mastercard, Amex), Apple Pay, Google Pay, PayPal and bank transfer."
+        }
+      ]
+    },
+    "imprint": {
+      "title": "Legal notice",
+      "sections": [
+        {
+          "heading": "",
+          "text": "Operator: {artist}"
+        },
+        {
+          "heading": "",
+          "text": "Address: … · UID: … · E-mail: {email}"
+        }
+      ]
+    },
+    "placeholderWarning": "",
+    "returns": {
+      "title": "Returns",
+      "sections": [
+        {
+          "heading": "",
+          "text": "Swiss law has no statutory right of withdrawal for online purchases. Voluntarily: if you do not like the painting, you can send it back undamaged within 14 days of receiving it."
+        },
+        {
+          "heading": "",
+          "text": "Please let me know by e-mail first: {email}"
+        }
+      ]
+    }
+  },
+  "jsonld": {
+    "jobTitle": "Painter",
+    "inStock": "In stock"
+  },
+  "error": {
+    "title": "The shop is not available right now",
+    "text": "Please try again in a few minutes.",
+    "retry": "Try again"
+  },
+  "payments": {
+    "title": "Pay securely with",
+    "transfer": "Bank transfer"
+  },
+  "account": {
+    "loginTitle": "Log in",
+    "loginMetaTitle": "Log in",
+    "registerTitle": "Create an account",
+    "registerMetaTitle": "Create an account",
+    "accountTitle": "My account",
+    "email": "E-mail",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "login": "Log in",
+    "loggingIn": "Logging in…",
+    "register": "Create account",
+    "registering": "Creating…",
+    "noAccount": "No account yet?",
+    "createOne": "Create one now",
+    "haveAccount": "Already have an account?",
+    "toLogin": "Log in",
+    "logout": "Log out",
+    "welcome": "Hello {name}!",
+    "orders": "My orders",
+    "noOrders": "You have not ordered anything yet.",
+    "toShop": "Go to the shop",
+    "order": "Order",
+    "date": "Date",
+    "total": "Total",
+    "status": "Status",
+    "statusOpen": "Open",
+    "statusPaid": "Paid",
+    "statusCancelled": "Cancelled",
+    "details": "Details",
+    "profile": "Your details",
+    "forgot": "Forgot your password? Write to me via the contact form.",
+    "benefits": "With an account you see your orders and check out faster.",
+    "errors": {
+      "invalid": "Please fill in all fields correctly.",
+      "credentials": "Wrong e-mail address or password.",
+      "exists": "There is already an account for this e-mail address. Please log in.",
+      "rate": "Too many attempts. Please try again in a few minutes.",
+      "failed": "Sorry, that did not work. Please try again."
+    }
+  }
+}

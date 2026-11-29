@@ -1,0 +1,8 @@
+.next
+.next-e2e
+node_modules
+package-lock.json
+uploads
+playwright-report
+test-results
+coverage

@@ -1,0 +1,17 @@
+import type { MetadataRoute } from "next";
+import { site } from "@/lib/site";
+
+const privatePaths = ["/admin", "/api", "/cart", "/checkout", "/order"];
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: [...privatePaths, ...privatePaths.map((path) => `/en${path}`)],
+      },
+    ],
+    sitemap: `${site.url}/sitemap.xml`,
+  };
+}

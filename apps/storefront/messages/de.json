@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "tagline": "Kunst, die dein Herz und dein Zuhause zum Strahlen bringt",
+    "description": "Handgemalte, einzigartige abstrakte Gemälde von Edina Balassa – Originale online kaufen, mit oder ohne Rahmen, sicher bezahlen.",
+    "titleHome": "Original-Gemälde online kaufen"
+  },
+  "nav": {
+    "home": "Startseite",
+    "shop": "Shop",
+    "sold": "Vergangene Werke",
+    "about": "Über mich",
+    "contact": "Kontakt",
+    "main": "Hauptmenü",
+    "mobile": "Mobiles Menü",
+    "menu": "Menü",
+    "closeMenu": "Menü schliessen",
+    "cart": "Warenkorb ({count, plural, =0 {leer} =1 {1 Artikel} other {# Artikel}})",
+    "language": "Sprache",
+    "skip": "Zum Inhalt springen",
+    "account": "Mein Konto",
+    "login": "Anmelden"
+  },
+  "common": {
+    "sold": "Ausverkauft",
+    "noImage": "Kein Bild",
+    "loading": "Wird geladen…",
+    "free": "Kostenlos",
+    "back": "Zurück",
+    "uniqueSuffix": "Unikat",
+    "decrease": "Anzahl verringern",
+    "increase": "Anzahl erhöhen"
+  },
+  "home": {
+    "heroEyebrow": "Original-Gemälde",
+    "heroTitle": "Kunst, die dein Herz und dein Zuhause zum Strahlen bringt",
+    "heroText": "Handgemalte, einzigartige abstrakte Werke – mit oder ohne Rahmen, sorgfältig verpackt, direkt aus dem Atelier.",
+    "heroShop": "Zum Shop",
+    "heroCommission": "Auftragsarbeit anfragen",
+    "heroView": "Ansehen",
+    "introEyebrow": "Schön, dass du da bist!",
+    "introTitle": "Ich bin {artist}",
+    "introP1": "Als abstrakte Malerin erzähle ich mit Farben, Strukturen und Schichten. Jedes Bild entsteht langsam, Schicht für Schicht – und jedes existiert nur ein einziges Mal.",
+    "introP2": "Ich glaube, ein Gemälde ist mehr als Dekoration: Es bringt Stimmung, Ruhe und eine persönliche Geschichte an deine Wände.",
+    "introCta": "Mehr über mich",
+    "introImageAlt": "{artist} im Atelier",
+    "featuredEyebrow": "Galerie",
+    "featuredTitle": "Aktuell verfügbare Werke",
+    "featuredEmpty": "Bald gibt es neue Werke.",
+    "featuredAll": "Alle Werke ansehen",
+    "promisesTitle": "Das bekommst du bei mir",
+    "promises": [
+      {
+        "title": "Echtes Unikat",
+        "text": "Jedes Gemälde ist ein signiertes Einzelstück – mit Echtheitszertifikat."
+      },
+      {
+        "title": "Sicher verpackt",
+        "text": "Sorgfältig mehrlagig verpackt und versichert versendet."
+      },
+      {
+        "title": "Auch mit Rahmen",
+        "text": "Wähle aus drei Rahmenfarben – das Bild kommt fertig zum Aufhängen."
+      }
+    ],
+    "commissionEyebrow": "Auftragsarbeit",
+    "commissionTitle": "Du wünschst dir ein Bild in deinen Farben?",
+    "commissionText": "Erzähl mir von deinem Raum, deinen Lieblingsfarben und der Grösse – und ich male dein ganz persönliches Bild.",
+    "commissionButton": "Schreib mir"
+  },
+  "gallery": {
+    "eyebrow": "Shop",
+    "title": "Original-Gemälde",
+    "intro": "Jedes Werk ist ein Unikat. Klicke auf ein Bild für Grösse, Technik und Rahmenoptionen.",
+    "empty": "Im Moment sind keine Werke verfügbar. Schau bald wieder vorbei!",
+    "metaTitle": "Shop – Original-Gemälde",
+    "metaDescription": "Handgemalte abstrakte Original-Gemälde von {artist}, mit oder ohne Rahmen. Jedes Werk ein Unikat."
+  },
+  "sold": {
+    "eyebrow": "Archiv",
+    "title": "Vergangene Werke",
+    "intro": "Diese Gemälde haben bereits ein neues Zuhause gefunden. Ein ähnliches Werk male ich dir gerne als Auftragsarbeit.",
+    "commissionLink": "Ähnliches Werk anfragen.",
+    "empty": "Noch keine verkauften Werke.",
+    "metaTitle": "Vergangene Werke",
+    "metaDescription": "Bereits verkaufte Gemälde von {artist}."
+  },
+  "painting": {
+    "size": "Grösse",
+    "technique": "Technik",
+    "year": "Entstanden",
+    "piece": "Exemplar",
+    "pieceValue": "Einzigartiges Original (1/1), signiert",
+    "priceNote": "Endpreis in CHF, zzgl. Versand",
+    "shippingFree": "Kostenloser Versand",
+    "soldOut": "Ausverkauft",
+    "frame": "Rahmen",
+    "withoutFrame": "Ohne Rahmen",
+    "frameName": "{name}-Rahmen",
+    "framePlus": "+ {price}",
+    "total": "Gesamt",
+    "addToCart": "In den Warenkorb legen",
+    "added": "Zum Warenkorb hinzugefügt.",
+    "toCart": "Weiter zum Warenkorb →",
+    "soldNotice": "Dieses Gemälde ist bereits verkauft.",
+    "requestSimilar": "Ähnliches Werk als Auftragsarbeit anfragen →",
+    "detailsTitle": "{title} – UNIKAT",
+    "details": [
+      "Grösse: {size}",
+      "Handgemalt: {technique}",
+      "!Einzigartiges Original – es existiert nur dieses eine Bild",
+      "Signiert auf der Rückseite",
+      "Mit Echtheitszertifikat",
+      "Mit UV-Schutzlack versiegelt",
+      "Versicherter Versand innerhalb der Schweiz und nach Liechtenstein"
+    ],
+    "shippingPayment": "Versand & Zahlung",
+    "shippingText": "Sorgfältig verpackt und versichert – innerhalb der Schweiz und nach Liechtenstein. Bezahlen kannst du mit Karte, Apple Pay / Google Pay, PayPal oder per Banküberweisung.",
+    "shippingDetails": "Details",
+    "galleryLabel": "Bildergalerie",
+    "counter": "{current} / {total}",
+    "showImage": "Bild {number} anzeigen",
+    "moreImages": "{title} – weitere Bilder",
+    "imageAlt": "{title} – Gemälde",
+    "cardSize": "{size}",
+    "metaTitleSold": "{title} (verkauft)",
+    "metaTitle": "{title} – Originalgemälde",
+    "metaDescription": "{title} – {technique}, {size}. Originalgemälde aus dem Atelier von {artist}.",
+    "breadcrumb": "Brotkrümelnavigation",
+    "home": "Startseite",
+    "shop": "Shop",
+    "artform": "Gemälde",
+    "adding": "Wird hinzugefügt…",
+    "unavailable": "So viele Stück sind leider nicht mehr verfügbar.",
+    "addFailed": "Das hat nicht geklappt. Bitte versuche es noch einmal.",
+    "aboutPainting": "Über das Bild",
+    "quantity": "Anzahl",
+    "onlyLeft": "{count, plural, =1 {Nur 1 Stück verfügbar!} other {Nur # Stück verfügbar!}}",
+    "enlarge": "Bild vergrössern",
+    "lightbox": "{title} – Vollbild",
+    "closeLightbox": "Schliessen",
+    "previousImage": "Vorheriges Bild",
+    "nextImage": "Nächstes Bild"
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "metaTitle": "Warenkorb",
+    "empty": "Dein Warenkorb ist leer.",
+    "browse": "Zum Shop",
+    "remove": "Entfernen",
+    "withFrame": "{name}-Rahmen (+ {price})",
+    "withoutFrame": "Ohne Rahmen",
+    "summary": "Zusammenfassung",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "total": "Gesamt",
+    "toCheckout": "Weiter zur Kasse",
+    "continue": "Weiter einkaufen",
+    "notice": {
+      "cancelled": "Die Zahlung wurde abgebrochen, es wurde nichts abgebucht. Dein Warenkorb ist erhalten geblieben.",
+      "failed": "Die Zahlung ist fehlgeschlagen, es wurde nichts abgebucht. Dein Warenkorb ist erhalten geblieben – du kannst es erneut versuchen."
+    },
+    "quantityOf": "Anzahl von {title}",
+    "notEnough": "So viele Stück sind leider nicht verfügbar.",
+    "each": "je {price}"
+  },
+  "checkout": {
+    "title": "Kasse",
+    "metaTitle": "Kasse",
+    "contact": "Kontakt",
+    "name": "Vollständiger Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "address": "Lieferadresse",
+    "country": "Land",
+    "zip": "Postleitzahl",
+    "city": "Ort",
+    "street": "Strasse, Hausnummer",
+    "note": "Anmerkung",
+    "payment": "Zahlungsart",
+    "yourOrder": "Deine Bestellung",
+    "orderSummary": "Bestellübersicht",
+    "shipping": "Versand",
+    "payable": "Zu zahlen",
+    "terms": "Ich habe die <terms>AGB</terms> und die <privacy>Datenschutzerklärung</privacy> gelesen und akzeptiere sie. *",
+    "submitTransfer": "Bestellung abschicken",
+    "submitOnline": "Weiter zur Zahlung",
+    "processing": "Wird verarbeitet…",
+    "legalNote": "Zahlungspflichtige Bestellung.",
+    "genericError": "Es ist ein Fehler aufgetreten.",
+    "methods": {
+      "card": {
+        "title": "Karte, Apple Pay, Google Pay",
+        "description": "Visa, Mastercard, American Express, Apple Pay, Google Pay – sichere Zahlung über Stripe."
+      },
+      "paypal": {
+        "title": "PayPal",
+        "description": "Zahle mit deinem PayPal-Konto oder per Karte über PayPal."
+      },
+      "transfer": {
+        "title": "Banküberweisung",
+        "description": "Ich reserviere das Bild für dich und versende es, sobald die Zahlung eingegangen ist."
+      }
+    },
+    "countries": {
+      "ch": "Schweiz",
+      "li": "Liechtenstein"
+    },
+    "countriesNote": "Ich versende in die Schweiz und nach Liechtenstein. Für andere Länder schreib mir gern.",
+    "payNow": "Jetzt bezahlen",
+    "changeDetails": "Angaben ändern",
+    "errors": {
+      "invalid": "Bitte fülle alle Pflichtfelder korrekt aus.",
+      "empty": "Dein Warenkorb ist leer.",
+      "unavailable": "Ein Bild in deinem Warenkorb ist leider nicht mehr verfügbar. Bitte entferne es aus dem Warenkorb.",
+      "method": "Diese Zahlungsart ist gerade nicht verfügbar.",
+      "failed": "Das hat leider nicht geklappt. Bitte versuche es noch einmal oder schreib mir.",
+      "rate": "Zu viele Versuche. Bitte versuche es in ein paar Minuten noch einmal."
+    },
+    "loginHint": "Schon Kundin oder Kunde? <login>Anmelden</login> – dann sind deine Daten schon ausgefüllt und die Bestellung erscheint in deinem Konto."
+  },
+  "order": {
+    "metaTitle": "Bestellung",
+    "number": "Bestellung #{id}",
+    "headingPaid": "Vielen Dank für deinen Einkauf!",
+    "headingTransfer": "Vielen Dank für deine Bestellung!",
+    "headingCancelled": "Bestellung storniert",
+    "headingPending": "Die Zahlung ist noch nicht abgeschlossen",
+    "paidText": "Vielen Dank! Ich melde mich in Kürze per E-Mail mit den Versanddetails.",
+    "pendingText": "Die Zahlung wird noch verarbeitet. Bitte lade die Seite in ein paar Sekunden neu.",
+    "cancelledText": "Diese Bestellung wurde storniert (abgelaufen oder abgebrochen).",
+    "backToGallery": "Zurück zur Galerie",
+    "bankTitle": "Überweisungsdaten",
+    "bankIntro": "Ich habe das Bild für dich reserviert. Bitte überweise den Gesamtbetrag mit diesen Angaben:",
+    "beneficiary": "Empfänger",
+    "iban": "IBAN",
+    "bank": "Bank",
+    "amount": "Betrag",
+    "reference": "Verwendungszweck",
+    "summary": "Zusammenfassung",
+    "shipping": "Versand",
+    "total": "Gesamt",
+    "paymentMethod": "Zahlungsart",
+    "shippingFree": "Kostenlos"
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Schreib mir",
+    "metaTitle": "Kontakt",
+    "metaDescription": "Fragen zu einem Bild oder eine Auftragsarbeit? Schreib {artist}.",
+    "intro": "Fragen zu einem Gemälde oder der Wunsch nach einer Auftragsarbeit? Ich freue mich auf deine Nachricht.",
+    "name": "Name",
+    "email": "E-Mail",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "send": "Nachricht senden",
+    "sending": "Wird gesendet…",
+    "success": "Danke für deine Nachricht! Ich melde mich so bald wie möglich bei dir.",
+    "subjects": {
+      "question": "Frage zu einem Gemälde",
+      "commission": "Auftragsarbeit",
+      "other": "Sonstiges"
+    },
+    "honeypot": "Webseite",
+    "instagram": "Instagram",
+    "errorInvalid": "Bitte gib deinen Namen, eine gültige E-Mail-Adresse und eine Nachricht an.",
+    "errorRate": "Du hast in kurzer Zeit zu viele Nachrichten gesendet. Bitte versuche es später erneut.",
+    "errorFailed": "Die Nachricht konnte gerade nicht gesendet werden. Bitte versuche es später noch einmal oder schreib mir per E-Mail."
+  },
+  "about": {
+    "eyebrow": "Über mich",
+    "metaTitle": "Über mich",
+    "metaDescription": "{artist}, abstrakte Malerin – über das Atelier, die Technik und die Entstehung der Gemälde.",
+    "imageAlt": "Porträt von {artist}",
+    "intro": "Hallo! Ich bin {artist}, abstrakte Malerin. Schon als Kind habe ich in der Sprache der Farben gedacht – heute male ich in meinem Atelier auf Leinwand, was sich mit Worten kaum sagen lässt.",
+    "techniqueTitle": "Zur Technik",
+    "techniqueText": "Ich arbeite mit Acryl, Strukturpaste und oft mit Blattgold. Die Bilder wachsen Schicht für Schicht: Durch tiefe Strukturen und feine Lichtspiele wirken sie zu jeder Tageszeit ein wenig anders.",
+    "uniqueTitle": "Warum sind meine Bilder einzigartig?",
+    "uniqueText": "Jedes Gemälde entsteht nur ein einziges Mal und kommt mit Signatur auf der Rückseite und Echtheitszertifikat zu dir. Kein Bild gleicht dem anderen.",
+    "cta": "Werke ansehen"
+  },
+  "footer": {
+    "tagline": "Jedes Gemälde ist ein einzigartiges, handgemaltes Original.",
+    "pages": "Seiten",
+    "information": "Informationen",
+    "legal": "Rechtliches",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "notFound": {
+    "title": "Diese Seite wurde nicht gefunden",
+    "back": "Zurück zum Shop"
+  },
+  "paintingStatus": {
+    "available": "Verfügbar",
+    "reserved": "Reserviert",
+    "sold": "Verkauft"
+  },
+  "paymentMethod": {
+    "card": "Karte / Apple Pay / Google Pay",
+    "paypal": "PayPal",
+    "transfer": "Banküberweisung"
+  },
+  "info": {
+    "terms": {
+      "title": "Allgemeine Geschäftsbedingungen",
+      "sections": [
+        {
+          "heading": "",
+          "text": "Diese Allgemeinen Geschäftsbedingungen gelten für die Nutzung des Online-Shops {site}."
+        },
+        {
+          "heading": "Angaben zum Betreiber",
+          "text": "Name: {artist} · Anschrift: … · UID: … · E-Mail: {email}"
+        },
+        {
+          "heading": "Bestellablauf",
+          "text": "Das Gemälde wird nach dem Einlegen in den Warenkorb, der Angabe der Lieferdaten und der Zahlung verbindlich bestellt."
+        },
+        {
+          "heading": "Preise",
+          "text": "Alle Preise sind Endpreise in Schweizer Franken (CHF). Der Rahmenaufpreis wird auf der Produktseite gesondert ausgewiesen."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "sections": [
+        {
+          "heading": "",
+          "text": "Die zur Abwicklung einer Bestellung nötigen Daten (Name, E-Mail, Telefon, Lieferadresse) verwende ich ausschliesslich zur Erfüllung der Bestellung."
+        },
+        {
+          "heading": "Auftragsverarbeiter",
+          "text": "Zahlung: Stripe, PayPal · Hosting: … · Versand: Die Schweizerische Post"
+        }
+      ]
+    },
+    "shipping": {
+      "title": "Versand und Zahlung",
+      "sections": [
+        {
+          "heading": "Versand",
+          "text": "Die Gemälde werden sorgfältig mehrlagig verpackt und versichert innerhalb der Schweiz und nach Liechtenstein versendet, in der Regel innerhalb von 3–5 Werktagen."
+        },
+        {
+          "heading": "Zahlungsarten",
+          "text": "Karte (Visa, Mastercard, Amex), Apple Pay, Google Pay, PayPal sowie Banküberweisung."
+        }
+      ]
+    },
+    "imprint": {
+      "title": "Impressum",
+      "sections": [
+        {
+          "heading": "",
+          "text": "Betreiber: {artist}"
+        },
+        {
+          "heading": "",
+          "text": "Anschrift: … · UID: … · E-Mail: {email}"
+        }
+      ]
+    },
+    "placeholderWarning": "",
+    "returns": {
+      "title": "Rückgabe",
+      "sections": [
+        {
+          "heading": "",
+          "text": "Für Online-Käufe gibt es in der Schweiz kein gesetzliches Widerrufsrecht. Freiwillig: Gefällt dir das Bild nicht, kannst du es innerhalb von 14 Tagen nach Erhalt unbeschädigt zurücksenden."
+        },
+        {
+          "heading": "",
+          "text": "Bitte melde dich vorher per E-Mail: {email}"
+        }
+      ]
+    }
+  },
+  "jsonld": {
+    "jobTitle": "Malerin",
+    "inStock": "Verfügbar"
+  },
+  "error": {
+    "title": "Der Shop ist gerade nicht erreichbar",
+    "text": "Bitte versuche es in ein paar Minuten noch einmal.",
+    "retry": "Erneut versuchen"
+  },
+  "payments": {
+    "title": "Sicher bezahlen mit",
+    "transfer": "Banküberweisung"
+  },
+  "account": {
+    "loginTitle": "Anmelden",
+    "loginMetaTitle": "Anmelden",
+    "registerTitle": "Konto erstellen",
+    "registerMetaTitle": "Konto erstellen",
+    "accountTitle": "Mein Konto",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "passwordHint": "Mindestens 8 Zeichen",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "login": "Anmelden",
+    "loggingIn": "Anmelden…",
+    "register": "Konto erstellen",
+    "registering": "Wird erstellt…",
+    "noAccount": "Noch kein Konto?",
+    "createOne": "Jetzt eines erstellen",
+    "haveAccount": "Schon ein Konto?",
+    "toLogin": "Zur Anmeldung",
+    "logout": "Abmelden",
+    "welcome": "Hallo {name}!",
+    "orders": "Meine Bestellungen",
+    "noOrders": "Du hast noch nichts bestellt.",
+    "toShop": "Zum Shop",
+    "order": "Bestellung",
+    "date": "Datum",
+    "total": "Betrag",
+    "status": "Status",
+    "statusOpen": "Offen",
+    "statusPaid": "Bezahlt",
+    "statusCancelled": "Storniert",
+    "details": "Details",
+    "profile": "Deine Angaben",
+    "forgot": "Passwort vergessen? Schreib mir über das Kontaktformular.",
+    "benefits": "Mit einem Konto siehst du deine Bestellungen und bestellst schneller.",
+    "errors": {
+      "invalid": "Bitte fülle alle Felder korrekt aus.",
+      "credentials": "E-Mail oder Passwort ist falsch.",
+      "exists": "Für diese E-Mail-Adresse gibt es schon ein Konto. Bitte melde dich an.",
+      "rate": "Zu viele Versuche. Bitte versuche es in ein paar Minuten noch einmal.",
+      "failed": "Das hat leider nicht geklappt. Bitte versuche es noch einmal."
+    }
+  }
+}

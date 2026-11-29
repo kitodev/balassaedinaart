@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "@fontsource/trirong/400.css";
+@import "@fontsource/trirong/500.css";
+@import "@fontsource/quattrocento-sans/400.css";
+@import "@fontsource/quattrocento-sans/400-italic.css";
+@import "@fontsource/quattrocento-sans/700.css";
+
+@theme {
+  /* Same typefaces as michellefrerk.com: Trirong for headings, Quattrocento Sans for text */
+  --font-serif: "Trirong", Georgia, serif;
+  --font-sans: "Quattrocento Sans", system-ui, sans-serif;
+
+  --color-paper: #ffffff;
+  --color-sand: #f6f4f0;
+  --color-ink: #252525;
+  --color-muted: #5f5b55;
+  --color-line: #e4e0d8;
+  --color-accent: #a8723f;
+  --color-accent-dark: #85582d;
+  --color-accent-light: #d9a972;
+}
+
+@layer base {
+  html {
+    @apply bg-paper text-ink antialiased;
+    scroll-behavior: smooth;
+  }
+  /* Body text: 16px, wide letter-spacing and airy line height like the reference shop */
+  body {
+    @apply font-sans text-base leading-[1.8] tracking-[0.0375em];
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-normal tracking-[0.025em];
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-ink px-8 py-3.5 text-[0.95rem] leading-none tracking-[0.065em] text-paper transition hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-ink px-8 py-3.5 text-[0.95rem] leading-none tracking-[0.065em] transition hover:bg-ink hover:text-paper;
+  }
+  .eyebrow {
+    @apply font-serif text-sm tracking-[0.2em] text-accent-dark uppercase;
+  }
+  .input {
+    @apply w-full rounded-sm border border-line bg-white px-3 py-2.5 text-ink placeholder:text-muted/60 focus:border-ink focus:outline-none;
+  }
+  .label {
+    @apply mb-1 block text-sm text-muted;
+  }
+  .prose-art p {
+    @apply mb-4;
+  }
+  .prose-art h2 {
+    @apply mt-8 mb-3 text-2xl;
+  }
+}

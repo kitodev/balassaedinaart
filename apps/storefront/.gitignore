@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+uploads/*
+!uploads/.gitkeep
+next-env.d.ts
+*.tsbuildinfo
+.next-e2e
+test-results
+playwright-report
